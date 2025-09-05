@@ -1,0 +1,162 @@
+[
+    {
+        "id": 1,
+        "name": "Real Madrid",
+        "country": "Spain",
+        "league": "La Liga",
+        "stadium": "Santiago Bernabéu",
+        "founded": 1902
+    },
+    {
+        "id": 2,
+        "name": "FC Barcelona",
+        "country": "Spain",
+        "league": "La Liga",
+        "stadium": "Spotify Camp Nou",
+        "founded": 1899
+    },
+    {
+        "id": 3,
+        "name": "Manchester City",
+        "country": "England",
+        "league": "Premier League",
+        "stadium": "Etihad Stadium",
+        "founded": 1880
+    },
+    {
+        "id": 4,
+        "name": "Arsenal",
+        "country": "England",
+        "league": "Premier League",
+        "stadium": "Emirates Stadium",
+        "founded": 1886
+    },
+    {
+        "id": 5,
+        "name": "Liverpool",
+        "country": "England",
+        "league": "Premier League",
+        "stadium": "Anfield",
+        "founded": 1892
+    },
+    {
+        "id": 6,
+        "name": "Bayern Munich",
+        "country": "Germany",
+        "league": "Bundesliga",
+        "stadium": "Allianz Arena",
+        "founded": 1900
+    },
+    {
+        "id": 7,
+        "name": "Borussia Dortmund",
+        "country": "Germany",
+        "league": "Bundesliga",
+        "stadium": "Signal Iduna Park",
+        "founded": 1909
+    },
+    {
+        "id": 8,
+        "name": "Paris Saint-Germain",
+        "country": "France",
+        "league": "Ligue 1",
+        "stadium": "Parc des Princes",
+        "founded": 1970
+    },
+    {
+        "id": 9,
+        "name": "Inter Milan",
+        "country": "Italy",
+        "league": "Serie A",
+        "stadium": "Giuseppe Meazza (San Siro)",
+        "founded": 1908
+    },
+    {
+        "id": 10,
+        "name": "AC Milan",
+        "country": "Italy",
+        "league": "Serie A",
+        "stadium": "Giuseppe Meazza (San Siro)",
+        "founded": 1899
+    },
+    {
+        "id": 11,
+        "name": "Juventus",
+        "country": "Italy",
+        "league": "Serie A",
+        "stadium": "Allianz Stadium",
+        "founded": 1897
+    },
+    {
+        "id": 12,
+        "name": "Chelsea",
+        "country": "England",
+        "league": "Premier League",
+        "stadium": "Stamford Bridge",
+        "founded": 1905
+    },
+    {
+        "id": 13,
+        "name": "Tottenham Hotspur",
+        "country": "England",
+        "league": "Premier League",
+        "stadium": "Tottenham Hotspur Stadium",
+        "founded": 1882
+    },
+    {
+        "id": 14,
+        "name": "Atlético Madrid",
+        "country": "Spain",
+        "league": "La Liga",
+        "stadium": "Cívitas Metropolitano",
+        "founded": 1903
+    },
+    {
+        "id": 15,
+        "name": "Napoli",
+        "country": "Italy",
+        "league": "Serie A",
+        "stadium": "Diego Armando Maradona",
+        "founded": 1926
+    },
+    {
+        "id": 16,
+        "name": "São Paulo",
+        "country": "Brazil",
+        "league": "Brasileirão Série A",
+        "stadium": "Morumbi",
+        "founded": 1930
+    },
+    {
+        "id": 17,
+        "name": "Flamengo",
+        "country": "Brazil",
+        "league": "Brasileirão Série A",
+        "stadium": "Maracanã",
+        "founded": 1895
+    },
+    {
+        "id": 18,
+        "name": "Palmeiras",
+        "country": "Brazil",
+        "league": "Brasileirão Série A",
+        "stadium": "Allianz Parque",
+        "founded": 1914
+    },
+    {
+        "id": 19,
+        "name": "Boca Juniors",
+        "country": "Argentina",
+        "league": "Liga Profesional",
+        "stadium": "La Bombonera",
+        "founded": 1905
+    },
+    {
+        "id": 20,
+        "name": "River Plate",
+        "country": "Argentina",
+        "league": "Liga Profesional",
+        "stadium": "Estadio Monumental",
+        "founded": 1901
+    }
+]
